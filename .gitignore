@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Model weights
+models/
+
+# Generated gRPC stubs
+src/quant_engine/grpc/*_pb2.py
+src/quant_engine/grpc/*_pb2_grpc.py
+
+/notes/
