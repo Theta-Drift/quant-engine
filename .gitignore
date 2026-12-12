@@ -16,4 +16,4 @@ models/
 src/quant_engine/grpc/*_pb2.py
 src/quant_engine/grpc/*_pb2_grpc.py
 
-/notes/
+.agents/skills/preferences
