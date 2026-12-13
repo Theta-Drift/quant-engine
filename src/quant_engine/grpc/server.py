@@ -7,7 +7,7 @@ from quant_engine.bert import Finbert
 from quant_engine.grpc import quant_pb2_grpc
 from quant_engine.grpc.servicers.finbert import FinbertServicer
 
-DEFAULT_PORT = 50051
+DEFAULT_PORT = 3063
 
 logger = logging.getLogger(__name__)
 
