@@ -16,7 +16,5 @@ models/
 src/quant_engine/grpc/*_pb2.py
 src/quant_engine/grpc/*_pb2_grpc.py
 
-.agents/skills/preferences
-
 # macOS
 .DS_Store
