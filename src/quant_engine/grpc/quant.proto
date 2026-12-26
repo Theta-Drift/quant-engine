@@ -6,10 +6,40 @@ service QuantEngine {
   rpc Finbert(FinbertRequest) returns (FinbertResponse);
 }
 
+service TimeSeries {
+  rpc Kronos(KronosRequest) returns (KronosResponse);
+}
+
 message FinbertRequest {
   string text = 1;
 }
 
 message FinbertResponse {
   map<string, float> scores = 1;
+}
+
+message Candle {
+  string timestamp = 1;
+  double open = 2;
+  double high = 3;
+  double low = 4;
+  double close = 5;
+  double volume = 6;
+}
+
+message KronosRequest {
+  repeated Candle candles = 1;
+  string ticker = 2;
+}
+
+message KronosStep {
+  string timestamp = 1;
+  double low = 2;
+  double median = 3;
+  double high = 4;
+}
+
+message KronosResponse {
+  repeated KronosStep steps = 1;
+  double volatility = 2;
 }
